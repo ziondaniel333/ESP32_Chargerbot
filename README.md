@@ -1,4 +1,4 @@
-# esp32_chargerbot
+# ESP32_Chargerbot
 ESP32-S3 wheeled robot with IMU-based heading correction and time-of-flight collision avoidance that docks and wirelessly charges a custom open-source smartwatch. Custom PCB, Qi wireless charging, differential-drive servo mobility. Node 1 of a larger open-source privacy-first ecosystem.
 
 Part 1 of an open-source privacy-first smartwatch project.
