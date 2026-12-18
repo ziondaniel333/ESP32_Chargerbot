@@ -408,6 +408,251 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -722,6 +967,337 @@
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:Polyfuse"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Polyfuse"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Polyfuse_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Polyfuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name ""
 						(effects
 							(font
@@ -5741,12 +6317,6 @@
 		(uuid "0e506568-2e04-4857-a206-c64d4ac6bfb6")
 	)
 	(junction
-		(at 22.86 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0e96bd18-1790-4d6f-8354-9791b9c8f3fb")
-	)
-	(junction
 		(at 247.65 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5829,12 +6399,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c0389cd-4410-4c1f-be7a-257010c58156")
-	)
-	(junction
-		(at 25.4 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2cd36601-69ee-4f34-920d-d3db235ae49d")
 	)
 	(junction
 		(at 81.28 142.24)
@@ -5927,6 +6491,18 @@
 		(uuid "519547c9-195b-4fe1-b0ba-416546a2750c")
 	)
 	(junction
+		(at 177.8 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "547c38ee-9258-467b-b392-68af68b86f9a")
+	)
+	(junction
+		(at 210.82 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54aaaf79-9b5d-4074-8691-4d9df6088712")
+	)
+	(junction
 		(at 254 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5979,12 +6555,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "739b2bb8-886f-4fc2-ae5c-2ddc4fdb8e2d")
-	)
-	(junction
-		(at 58.42 53.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "742f5afe-e9c4-402e-bd9d-fd6f7a306a1f")
 	)
 	(junction
 		(at 128.27 43.18)
@@ -6077,16 +6647,10 @@
 		(uuid "983bde7f-4cbf-4984-9e10-2c59420532c5")
 	)
 	(junction
-		(at 25.4 100.33)
+		(at 177.8 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a1bbe625-42a3-44e8-8985-6ee5a30d0c22")
-	)
-	(junction
-		(at 39.37 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2f55cf7-c51d-4add-b3f5-78ab7b18cb4a")
+		(uuid "9851ccfe-f0af-4999-88fb-57aa2c7fe1d6")
 	)
 	(junction
 		(at 163.83 144.78)
@@ -6111,6 +6675,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ae7ea102-c80b-4b5e-a2ef-9ddc6b9c4508")
+	)
+	(junction
+		(at 160.02 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af81bb2a-d6cd-47f2-aaf8-6f3a0d45003b")
+	)
+	(junction
+		(at 198.12 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b121d95a-5d46-4aa5-b282-b0ee428ad85b")
 	)
 	(junction
 		(at 128.27 111.76)
@@ -6149,6 +6725,12 @@
 		(uuid "beb52c9a-3ec3-476b-a9fb-0fdd7801f4ff")
 	)
 	(junction
+		(at 214.63 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6048aad-d7e4-4bcc-a7a7-8c42b018e31e")
+	)
+	(junction
 		(at 138.43 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6185,12 +6767,6 @@
 		(uuid "d208ae93-029d-497f-8692-1c17bf5f6965")
 	)
 	(junction
-		(at 25.4 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d52f100e-f721-4bd9-9882-10c56a9fb96b")
-	)
-	(junction
 		(at 271.78 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6203,16 +6779,16 @@
 		(uuid "ddc545fb-43d4-47ff-a3eb-a5719588020b")
 	)
 	(junction
-		(at 121.92 87.63)
+		(at 175.26 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "de26b76a-a1ba-4841-bff9-a12191c652f9")
+		(uuid "e476eff9-00bd-4008-9ce9-3e11a4776c71")
 	)
 	(junction
-		(at 27.94 133.35)
+		(at 99.06 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e33a699f-5dc5-4326-98da-06ee21f66ea2")
+		(uuid "e517d84e-0ea4-4884-b6ea-5ea923029114")
 	)
 	(junction
 		(at 123.19 86.36)
@@ -6233,6 +6809,12 @@
 		(uuid "eb880c7d-9afe-49c0-affd-a4a7761d4b40")
 	)
 	(junction
+		(at 59.69 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec824fbc-aedc-4b5a-8a2a-b070660990a8")
+	)
+	(junction
 		(at 278.13 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6249,12 +6831,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd714ba8-f6d0-4883-b5f1-a0a1e9afaffb")
-	)
-	(junction
-		(at 198.12 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fdf425f8-0c10-4ea1-baf0-f4fdc4b788b8")
 	)
 	(no_connect
 		(at 193.04 68.58)
@@ -6309,20 +6885,12 @@
 		(uuid "7b347ce0-dbf8-4990-9df8-e1911c58cec8")
 	)
 	(no_connect
-		(at 120.65 124.46)
-		(uuid "7c23dec3-b08e-4d75-bac7-ad51826e97a7")
-	)
-	(no_connect
 		(at 193.04 104.14)
 		(uuid "7ea1892d-5965-45a2-816b-c8ef212b7559")
 	)
 	(no_connect
 		(at 193.04 63.5)
 		(uuid "81fb947f-ee2b-4d59-ae2d-83e9db83a4db")
-	)
-	(no_connect
-		(at 214.63 99.06)
-		(uuid "92aaf978-b798-468c-a7d5-6437f7478732")
 	)
 	(no_connect
 		(at 193.04 93.98)
@@ -6353,10 +6921,6 @@
 		(uuid "be0a5623-bffa-46a8-bb3e-8989d5159c06")
 	)
 	(no_connect
-		(at 229.87 153.67)
-		(uuid "c3df3419-05ac-43e4-b497-f2fe85f8e0df")
-	)
-	(no_connect
 		(at 252.73 118.11)
 		(uuid "c9f50386-65d6-49be-a61a-b4fe94092cd9")
 	)
@@ -6383,10 +6947,6 @@
 	(no_connect
 		(at 162.56 71.12)
 		(uuid "e46b33a0-3269-4faa-82a2-dff5f0ede2d0")
-	)
-	(no_connect
-		(at 52.07 115.57)
-		(uuid "ea20f03a-3b2c-4056-83e6-778e88cd0679")
 	)
 	(no_connect
 		(at 53.34 73.66)
@@ -6458,13 +7018,13 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 102.87) (xy 53.34 97.79)
+			(xy 200.66 54.61) (xy 200.66 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0242e9ab-1132-4481-9f9e-bc2b501bbad7")
+		(uuid "0252f8c5-de52-4da0-96c5-52e2570e1195")
 	)
 	(wire
 		(pts
@@ -6518,6 +7078,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 107.95) (xy 48.26 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "057b4d07-a466-405f-ba56-01bab775f940")
+	)
+	(wire
+		(pts
 			(xy 198.12 123.19) (xy 148.59 123.19)
 		)
 		(stroke
@@ -6558,16 +7128,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 93.98) (xy 31.75 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08f74696-9843-458e-8fb0-cd1ba4a3b91f")
-	)
-	(wire
-		(pts
 			(xy 245.11 107.95) (xy 242.57 107.95)
 		)
 		(stroke
@@ -6598,7 +7158,17 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 158.75) (xy 153.67 158.75)
+			(xy 53.34 44.45) (xy 53.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09cbaa75-4cb7-405a-95f3-b8dca5c405f3")
+	)
+	(wire
+		(pts
+			(xy 232.41 158.75) (xy 210.82 158.75)
 		)
 		(stroke
 			(width 0)
@@ -6628,7 +7198,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 50.8) (xy 50.8 49.53)
+			(xy 50.8 40.64) (xy 50.8 50.8)
 		)
 		(stroke
 			(width 0)
@@ -6695,6 +7265,16 @@
 			(type default)
 		)
 		(uuid "0f31a2aa-c354-41f9-b574-769947543d56")
+	)
+	(wire
+		(pts
+			(xy 46.99 105.41) (xy 50.8 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f38292e-b723-41e4-b6fe-2702df0c22c7")
 	)
 	(wire
 		(pts
@@ -6775,6 +7355,16 @@
 			(type default)
 		)
 		(uuid "13ab688a-76e9-4c69-bb08-5a0498ada8fa")
+	)
+	(wire
+		(pts
+			(xy 214.63 99.06) (xy 214.63 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c413cb-6c0f-4b7f-b38b-3077f8963570")
 	)
 	(wire
 		(pts
@@ -6958,6 +7548,26 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 100.33) (xy 214.63 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1edd7b66-ab94-4a7d-8cfb-8df0769c8172")
+	)
+	(wire
+		(pts
+			(xy 49.53 86.36) (xy 49.53 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef0afaf-7702-4872-860e-5cbd9696efa3")
+	)
+	(wire
+		(pts
 			(xy 227.33 102.87) (xy 227.33 68.58)
 		)
 		(stroke
@@ -6988,6 +7598,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 114.3) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21ff1de2-b870-4bde-854f-e927df3263d4")
+	)
+	(wire
+		(pts
 			(xy 214.63 135.89) (xy 214.63 138.43)
 		)
 		(stroke
@@ -7008,16 +7628,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 100.33) (xy 25.4 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "239638a3-841b-4e39-b6e7-f03cda887806")
-	)
-	(wire
-		(pts
 			(xy 114.3 68.58) (xy 114.3 66.04)
 		)
 		(stroke
@@ -7025,6 +7635,16 @@
 			(type default)
 		)
 		(uuid "23add2ed-3e3f-4b88-bacd-968af44ae74c")
+	)
+	(wire
+		(pts
+			(xy 194.31 50.8) (xy 194.31 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2464587f-fb5f-4b3a-902e-fc0b8cf32f95")
 	)
 	(wire
 		(pts
@@ -7158,6 +7778,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 63.5) (xy 162.56 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d2d752a-8bb8-409f-a834-77e1bcfa9344")
+	)
+	(wire
+		(pts
 			(xy 243.84 100.33) (xy 243.84 106.68)
 		)
 		(stroke
@@ -7195,16 +7825,6 @@
 			(type default)
 		)
 		(uuid "2e028cde-dcfa-4847-9bb7-189b8bb52ca3")
-	)
-	(wire
-		(pts
-			(xy 53.34 97.79) (xy 157.48 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e1d1b37-2e4e-4bb3-9103-3f0367a736fd")
 	)
 	(wire
 		(pts
@@ -7318,16 +7938,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 123.19) (xy 27.94 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34ad7f38-2b7c-4de8-af60-2d8098f8205e")
-	)
-	(wire
-		(pts
 			(xy 135.89 161.29) (xy 135.89 160.02)
 		)
 		(stroke
@@ -7348,13 +7958,13 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 133.35) (xy 27.94 133.35)
+			(xy 92.71 102.87) (xy 92.71 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "364f6bc3-78a5-42dc-817d-500bcf7e651b")
+		(uuid "35d8e05f-80f4-4bda-b7ac-fbe70face026")
 	)
 	(wire
 		(pts
@@ -7555,16 +8165,6 @@
 			(type default)
 		)
 		(uuid "3dfe76ac-fefe-469b-b6b1-e0d2624485df")
-	)
-	(wire
-		(pts
-			(xy 58.42 49.53) (xy 58.42 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e1c92c8-b8b4-4991-8714-8c492b845319")
 	)
 	(wire
 		(pts
@@ -7778,6 +8378,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 53.34) (xy 177.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46be154e-a446-48d5-aedc-8b631a2b9b92")
+	)
+	(wire
+		(pts
 			(xy 148.59 104.14) (xy 162.56 104.14)
 		)
 		(stroke
@@ -7795,6 +8405,16 @@
 			(type default)
 		)
 		(uuid "4715f64b-eb87-4dfb-a308-1ce75dd9eaf7")
+	)
+	(wire
+		(pts
+			(xy 177.8 50.8) (xy 180.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47401ba5-fd24-4ba9-8da1-259432111d8d")
 	)
 	(wire
 		(pts
@@ -7968,6 +8588,16 @@
 	)
 	(wire
 		(pts
+			(xy 49.53 86.36) (xy 99.06 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eb80c9e-ef3e-4228-ab33-7977e814a60b")
+	)
+	(wire
+		(pts
 			(xy 255.27 66.04) (xy 257.81 66.04)
 		)
 		(stroke
@@ -8038,16 +8668,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 110.49) (xy 95.25 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52f3a172-9d9d-4554-839b-0c3118e907e5")
-	)
-	(wire
-		(pts
 			(xy 227.33 153.67) (xy 227.33 157.48)
 		)
 		(stroke
@@ -8098,16 +8718,6 @@
 	)
 	(wire
 		(pts
-			(xy 20.32 133.35) (xy 22.86 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "555c77ba-e997-4843-ac3d-9e68dc244ced")
-	)
-	(wire
-		(pts
 			(xy 149.86 53.34) (xy 166.37 53.34)
 		)
 		(stroke
@@ -8135,6 +8745,16 @@
 			(type default)
 		)
 		(uuid "585d3245-b4d9-4355-81a5-ef2bfe12cf42")
+	)
+	(wire
+		(pts
+			(xy 120.65 123.19) (xy 120.65 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a010b23-8221-4839-aec6-a3bd6e449630")
 	)
 	(wire
 		(pts
@@ -8248,16 +8868,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 101.6) (xy 25.4 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f0f3ffa-316c-4760-9090-7de0101d1eaa")
-	)
-	(wire
-		(pts
 			(xy 246.38 109.22) (xy 245.11 109.22)
 		)
 		(stroke
@@ -8358,23 +8968,13 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 95.25) (xy 41.91 93.98)
+			(xy 200.66 119.38) (xy 175.26 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62fb541f-bb63-48ee-afd1-d46b5d02c98c")
-	)
-	(wire
-		(pts
-			(xy 53.34 44.45) (xy 53.34 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63a0fe7c-8101-4902-8ffc-f6d0429d5041")
+		(uuid "6342d688-7ad8-429e-bb75-46ae083ca16b")
 	)
 	(wire
 		(pts
@@ -8388,16 +8988,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 133.35) (xy 41.91 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64c503aa-19bb-4dea-8557-1836e7d73422")
-	)
-	(wire
-		(pts
 			(xy 256.54 63.5) (xy 260.35 63.5)
 		)
 		(stroke
@@ -8405,16 +8995,6 @@
 			(type default)
 		)
 		(uuid "65af6e85-1050-4d42-9804-4a586826a196")
-	)
-	(wire
-		(pts
-			(xy 95.25 87.63) (xy 121.92 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "660436fa-53bd-4c5b-9bea-0077f0102ba9")
 	)
 	(wire
 		(pts
@@ -8458,13 +9038,13 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 53.34) (xy 88.9 53.34)
+			(xy 214.63 100.33) (xy 207.01 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "67cd1ce5-b205-49fe-8323-64b7f080c6dc")
+		(uuid "67d23e74-017e-424b-9905-af819f93d2bf")
 	)
 	(wire
 		(pts
@@ -8598,16 +9178,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 102.87) (xy 53.34 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6de43ba4-c333-4e16-9344-83564246ad5a")
-	)
-	(wire
-		(pts
 			(xy 240.03 97.79) (xy 238.76 97.79)
 		)
 		(stroke
@@ -8665,6 +9235,16 @@
 			(type default)
 		)
 		(uuid "6f84c1f8-434c-41a4-a8f7-f85bbe0b9398")
+	)
+	(wire
+		(pts
+			(xy 207.01 100.33) (xy 207.01 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f89121c-a43d-4922-8340-c27d17992302")
 	)
 	(wire
 		(pts
@@ -8735,16 +9315,6 @@
 			(type default)
 		)
 		(uuid "71df3bfc-9409-41e6-a80e-bf6c84192e88")
-	)
-	(wire
-		(pts
-			(xy 22.86 120.65) (xy 22.86 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7218f3f0-c346-417e-a065-3b633691994e")
 	)
 	(wire
 		(pts
@@ -8878,6 +9448,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 40.64) (xy 59.69 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a441356-030c-4228-babf-f85cd0d75c04")
+	)
+	(wire
+		(pts
 			(xy 41.91 179.07) (xy 41.91 170.18)
 		)
 		(stroke
@@ -8895,16 +9475,6 @@
 			(type default)
 		)
 		(uuid "7aa4ed08-9ab9-473e-86b2-f87462035a2c")
-	)
-	(wire
-		(pts
-			(xy 33.02 95.25) (xy 33.02 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c450db9-96b2-4e0f-abad-b21975e75e11")
 	)
 	(wire
 		(pts
@@ -8988,6 +9558,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 153.67) (xy 229.87 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816b77d7-b913-48b6-aa56-db567ecd76e2")
+	)
+	(wire
+		(pts
 			(xy 270.51 102.87) (xy 267.97 102.87)
 		)
 		(stroke
@@ -9048,16 +9628,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 128.27) (xy 22.86 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87747d55-a410-46e7-9a88-9a90081cd48b")
-	)
-	(wire
-		(pts
 			(xy 54.61 125.73) (xy 97.79 125.73)
 		)
 		(stroke
@@ -9065,6 +9635,16 @@
 			(type default)
 		)
 		(uuid "87b757e3-8d4b-4cd5-8d8a-7901f7f6c011")
+	)
+	(wire
+		(pts
+			(xy 46.99 102.87) (xy 92.71 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "880b76ae-cf11-4319-845c-d1af2bc32e6b")
 	)
 	(wire
 		(pts
@@ -9138,6 +9718,16 @@
 	)
 	(wire
 		(pts
+			(xy 187.96 50.8) (xy 194.31 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b5d9800-19df-4dba-90c9-59778dec9053")
+	)
+	(wire
+		(pts
 			(xy 198.12 44.45) (xy 217.17 44.45)
 		)
 		(stroke
@@ -9175,16 +9765,6 @@
 			(type default)
 		)
 		(uuid "8dddd6b8-1100-4c05-9090-298223b943d4")
-	)
-	(wire
-		(pts
-			(xy 92.71 93.98) (xy 106.68 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e03b6ef-b3de-4917-9970-5cb32f8e993f")
 	)
 	(wire
 		(pts
@@ -9328,6 +9908,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 158.75) (xy 210.82 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93d68b76-e09f-4490-986b-6d7c7fa00394")
+	)
+	(wire
+		(pts
 			(xy 146.05 144.78) (xy 163.83 144.78)
 		)
 		(stroke
@@ -9398,6 +9988,26 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 40.64) (xy 74.93 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989140cc-ad53-48fa-b7e0-3bead8fe9d43")
+	)
+	(wire
+		(pts
+			(xy 208.28 147.32) (xy 210.82 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "989d183e-b99d-4b23-98d6-09b17ef7aad0")
+	)
+	(wire
+		(pts
 			(xy 132.08 96.52) (xy 132.08 119.38)
 		)
 		(stroke
@@ -9405,6 +10015,16 @@
 			(type default)
 		)
 		(uuid "98d731df-53ef-48bb-92f6-7f5003735fbb")
+	)
+	(wire
+		(pts
+			(xy 210.82 154.94) (xy 210.82 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98ee5cd9-c967-474c-8e0d-4567ca1a23b2")
 	)
 	(wire
 		(pts
@@ -9445,6 +10065,16 @@
 			(type default)
 		)
 		(uuid "9a58e982-9bc4-4afd-b3e5-3b07bc7f4d9d")
+	)
+	(wire
+		(pts
+			(xy 46.99 100.33) (xy 49.53 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a7e4d10-7282-4487-a503-561a8208c437")
 	)
 	(wire
 		(pts
@@ -9505,16 +10135,6 @@
 			(type default)
 		)
 		(uuid "9b05ccc7-32f3-4940-bcf5-3069909801d6")
-	)
-	(wire
-		(pts
-			(xy 92.71 107.95) (xy 92.71 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b4f892f-51e4-426f-8752-5debc6ea868b")
 	)
 	(wire
 		(pts
@@ -9628,13 +10248,13 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 130.81) (xy 27.94 133.35)
+			(xy 59.69 40.64) (xy 64.77 40.64)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a06c2ce7-490e-4099-9ce5-e6f7cf85c25c")
+		(uuid "a068bc68-abe5-4982-ae9e-40a30473d13b")
 	)
 	(wire
 		(pts
@@ -9665,6 +10285,16 @@
 			(type default)
 		)
 		(uuid "a2389101-9561-41dd-856c-ec3e8d247ab1")
+	)
+	(wire
+		(pts
+			(xy 190.5 54.61) (xy 200.66 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d00511-aad8-4d11-a797-a6bf88e883d5")
 	)
 	(wire
 		(pts
@@ -9838,16 +10468,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 107.95) (xy 92.71 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aada7b92-b94e-45f6-ae2d-2f3893c2f8fa")
-	)
-	(wire
-		(pts
 			(xy 149.86 181.61) (xy 156.21 181.61)
 		)
 		(stroke
@@ -9885,16 +10505,6 @@
 			(type default)
 		)
 		(uuid "ab955ea4-7338-4ea1-b012-785c2bcd07c0")
-	)
-	(wire
-		(pts
-			(xy 39.37 125.73) (xy 39.37 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac41a2be-e879-49b2-9461-a313bc50b034")
 	)
 	(wire
 		(pts
@@ -9968,13 +10578,13 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 99.06) (xy 25.4 97.79)
+			(xy 59.69 53.34) (xy 88.9 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b12adbe8-653c-459c-b8d6-71d2ecb0a1fa")
+		(uuid "b1d11295-8cd4-4275-8a67-90686e6b5bc5")
 	)
 	(wire
 		(pts
@@ -10108,6 +10718,26 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 114.3) (xy 177.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6bfc3b3-c697-481e-bdc9-76713a52ef14")
+	)
+	(wire
+		(pts
+			(xy 29.21 44.45) (xy 53.34 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7467bd9-a194-4ff4-8117-176f8286156a")
+	)
+	(wire
+		(pts
 			(xy 156.21 143.51) (xy 175.26 143.51)
 		)
 		(stroke
@@ -10138,16 +10768,6 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 101.6) (xy 25.4 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b964223b-2c5b-42db-8473-41baa16e7383")
-	)
-	(wire
-		(pts
 			(xy 234.95 118.11) (xy 234.95 104.14)
 		)
 		(stroke
@@ -10165,16 +10785,6 @@
 			(type default)
 		)
 		(uuid "ba9a1317-7002-49ac-ae80-634bdc9e7565")
-	)
-	(wire
-		(pts
-			(xy 25.4 101.6) (xy 27.94 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb18d58b-0a9b-4540-9121-66ac8f1aec7e")
 	)
 	(wire
 		(pts
@@ -10198,7 +10808,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 114.3) (xy 177.8 114.3)
+			(xy 163.83 114.3) (xy 175.26 114.3)
 		)
 		(stroke
 			(width 0)
@@ -10235,6 +10845,16 @@
 			(type default)
 		)
 		(uuid "be3bca86-47ad-492c-9161-cb2e47af624d")
+	)
+	(wire
+		(pts
+			(xy 160.02 54.61) (xy 182.88 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be7c92c9-aed9-4f21-b101-4326ee7b20ef")
 	)
 	(wire
 		(pts
@@ -10285,26 +10905,6 @@
 			(type default)
 		)
 		(uuid "c0318f44-3327-4708-bae1-dfb82c9ca735")
-	)
-	(wire
-		(pts
-			(xy 39.37 95.25) (xy 33.02 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c047bb32-11c2-44aa-b4e7-9f41fd2010ba")
-	)
-	(wire
-		(pts
-			(xy 31.75 93.98) (xy 31.75 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c29f6bf7-dbd4-4a32-92c1-929a038d5113")
 	)
 	(wire
 		(pts
@@ -10368,16 +10968,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 100.33) (xy 25.4 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c56efb5f-53fb-48c8-aedc-c4925ad723b3")
-	)
-	(wire
-		(pts
 			(xy 60.96 48.26) (xy 60.96 63.5)
 		)
 		(stroke
@@ -10398,16 +10988,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 133.35) (xy 39.37 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c6b714de-951a-4425-948a-ef36e4bdf014")
-	)
-	(wire
-		(pts
 			(xy 144.78 68.58) (xy 144.78 77.47)
 		)
 		(stroke
@@ -10425,6 +11005,16 @@
 			(type default)
 		)
 		(uuid "c8a7969f-1f7a-4da7-97c1-8dddb78124ba")
+	)
+	(wire
+		(pts
+			(xy 214.63 109.22) (xy 214.63 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8b9976e-2576-4a5d-84fa-10093a2d6d34")
 	)
 	(wire
 		(pts
@@ -10505,6 +11095,16 @@
 			(type default)
 		)
 		(uuid "ce65ebca-076c-45cf-a30c-84b878dc2581")
+	)
+	(wire
+		(pts
+			(xy 72.39 40.64) (xy 74.93 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce879940-df34-4e51-82a4-0f9580a6ed1e")
 	)
 	(wire
 		(pts
@@ -10598,6 +11198,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 40.64) (xy 59.69 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2597f4f-22bb-49e5-8944-26052eff2d3a")
+	)
+	(wire
+		(pts
 			(xy 133.35 124.46) (xy 133.35 123.19)
 		)
 		(stroke
@@ -10645,6 +11255,16 @@
 			(type default)
 		)
 		(uuid "d6bacd28-f248-4aac-a45a-6ea3bc7dee8f")
+	)
+	(wire
+		(pts
+			(xy 207.01 109.22) (xy 207.01 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d74ac04f-3163-4f5b-a9a8-286e461b2c1d")
 	)
 	(wire
 		(pts
@@ -10768,6 +11388,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 123.19) (xy 120.65 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd22d2b5-ebf6-4b56-bc85-d4949fbb257e")
+	)
+	(wire
+		(pts
 			(xy 212.09 115.57) (xy 121.92 115.57)
 		)
 		(stroke
@@ -10805,16 +11435,6 @@
 			(type default)
 		)
 		(uuid "de8e2b28-4049-4fb3-9629-2e6ec3eeab67")
-	)
-	(wire
-		(pts
-			(xy 41.91 133.35) (xy 41.91 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e013d1ef-f306-4c47-8bb7-1b95af91f2d9")
 	)
 	(wire
 		(pts
@@ -10968,6 +11588,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 93.98) (xy 106.68 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68b9ec9-0913-461e-809f-70c9018494a6")
+	)
+	(wire
+		(pts
 			(xy 250.19 95.25) (xy 250.19 101.6)
 		)
 		(stroke
@@ -10998,16 +11628,6 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 99.06) (xy 25.4 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e70d413c-c3b1-4f7f-887c-9cf474c12109")
-	)
-	(wire
-		(pts
 			(xy 62.23 76.2) (xy 67.31 76.2)
 		)
 		(stroke
@@ -11025,16 +11645,6 @@
 			(type default)
 		)
 		(uuid "e80f10c3-3940-43fc-9978-aeb2eba2ea92")
-	)
-	(wire
-		(pts
-			(xy 50.8 49.53) (xy 58.42 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8374cd7-0403-461f-8ca1-c90090477597")
 	)
 	(wire
 		(pts
@@ -11105,6 +11715,16 @@
 			(type default)
 		)
 		(uuid "ea4866e6-8bcd-46ad-9ff6-c6d9b632503f")
+	)
+	(wire
+		(pts
+			(xy 175.26 119.38) (xy 175.26 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea5fb33f-1d28-41e4-9f7c-33fac3c51b89")
 	)
 	(wire
 		(pts
@@ -11198,6 +11818,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 97.79) (xy 157.48 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef8ad4da-0124-42c6-9002-490b8c36a6c0")
+	)
+	(wire
+		(pts
 			(xy 45.72 50.8) (xy 45.72 46.99)
 		)
 		(stroke
@@ -11205,6 +11835,26 @@
 			(type default)
 		)
 		(uuid "ef9d52f3-ea01-4145-8063-e0ec5931792e")
+	)
+	(wire
+		(pts
+			(xy 46.99 107.95) (xy 48.26 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0bd2dfd-57a5-45fb-af53-a83620173091")
+	)
+	(wire
+		(pts
+			(xy 160.02 63.5) (xy 160.02 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f22b4f53-6157-40e6-af99-330d0c6ab20f")
 	)
 	(wire
 		(pts
@@ -11288,7 +11938,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 63.5) (xy 162.56 63.5)
+			(xy 147.32 63.5) (xy 160.02 63.5)
 		)
 		(stroke
 			(width 0)
@@ -11438,16 +12088,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 110.49) (xy 95.25 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdc9409b-b89f-4e06-9dcb-e239219d224b")
-	)
-	(wire
-		(pts
 			(xy 66.04 71.12) (xy 67.31 71.12)
 		)
 		(stroke
@@ -11475,6 +12115,16 @@
 			(justify left bottom)
 		)
 		(uuid "23cf47d1-c4fc-4e4d-ab24-58aca78e3b9f")
+	)
+	(label "VBUS_IN"
+		(at 50.8 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4e113901-f639-42f8-95e4-7a3f4d605c79")
 	)
 	(label "MIC_SD"
 		(at 181.61 133.35 0)
@@ -11536,6 +12186,16 @@
 		)
 		(uuid "b216f8ed-b89f-49b5-91b1-4d521670e77a")
 	)
+	(label "VBUS_IN"
+		(at 58.42 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d65a5911-75ea-4fd0-9771-cb8d4dda4d8e")
+	)
 	(label "USB_DP"
 		(at 68.58 76.2 0)
 		(effects
@@ -11588,7 +12248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905"
 			(at 90.17 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -11601,6 +12261,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 90.17 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 90.17 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11669,7 +12340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 275.59 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11682,6 +12353,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 275.59 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 275.59 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11751,7 +12433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905"
 			(at 91.44 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -11764,6 +12446,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 91.44 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25905"
+			(at 91.44 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11830,7 +12523,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/TDKInvenSense-MPU6050/C24112"
 			(at 124.46 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -11843,6 +12536,17 @@
 		)
 		(property "Description" "InvenSense 6-Axis Motion Sensor, Gyroscope, Accelerometer, I2C"
 			(at 128.27 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C24112"
+			(at 128.27 142.24 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11934,6 +12638,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 214.63 110.49 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "112afa06-0eae-4658-ac99-dccf7c7e0d67")
+		(property "Reference" "#PWR032"
+			(at 214.63 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 214.63 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f896a7e-e1ed-443d-bfc2-1f28bbf9e49a")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Driver_LED:PCA9685PW")
 		(at 242.57 135.89 90)
 		(unit 1)
@@ -11990,6 +12772,17 @@
 		)
 		(property "Description" "16-channel 12-bit PWM Fm+ I2C-bus LED controller RGBA TSSOP"
 			(at 242.57 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2678753"
+			(at 242.57 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12136,7 +12929,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 271.78 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -12149,6 +12942,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 271.78 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 271.78 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12263,8 +13067,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C273611"
-			(at 227.33 49.53 0)
+		(property "LCSC" "C273611"
+			(at 227.33 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12382,8 +13186,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C273611"
-			(at 236.22 67.31 0)
+		(property "LCSC" "C273611"
+			(at 236.22 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12456,7 +13260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1883-0402B222K500NT/C1531"
 			(at 104.14 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -12469,6 +13273,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 104.14 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1531"
+			(at 104.14 165.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12494,8 +13309,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 20.32 133.35 90)
+		(lib_id "Device:R")
+		(at 220.98 44.45 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12503,9 +13318,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "224e2356-0a5f-44dd-8039-d6e74b1ce903")
-		(property "Reference" "#PWR013"
-			(at 24.13 133.35 0)
+		(uuid "252793ed-a9b7-432f-890c-33ae8711c7f4")
+		(property "Reference" "R10"
+			(at 213.36 43.434 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "330"
+			(at 213.36 45.974 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 220.98 46.228 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12515,19 +13352,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 20.32 136.652 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 133.35 0)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
+			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12537,8 +13363,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 20.32 133.35 0)
+		(property "Description" "Resistor"
+			(at 220.98 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12548,8 +13374,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 20.32 133.35 0)
+		(property "LCSC" "C25104"
+			(at 220.98 44.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12558,14 +13384,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "2"
+			(uuid "6064c4b1-92e6-4beb-9e79-4d48e242a531")
 		)
 		(pin "1"
-			(uuid "dc2ab035-a204-421f-ad1d-fd99433185d7")
+			(uuid "423b85ff-de21-4f50-ad68-829412b46074")
 		)
 		(instances
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "#PWR013")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12614,7 +13443,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 214.63 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12627,6 +13456,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 214.63 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 214.63 66.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12646,87 +13486,6 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 22.86 124.46 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "282d286c-06a6-40ac-860d-65f698d42eec")
-		(property "Reference" "C10"
-			(at 13.716 122.682 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100nF"
-			(at 13.716 125.222 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 21.8948 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 22.86 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c391b7dc-cf44-421c-931c-6e02e22d722d")
-		)
-		(pin "2"
-			(uuid "dfd25826-ac51-4117-a98c-c1a30dd72f1b")
-		)
-		(instances
-			(project "esp32_chargerbot"
-				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -12854,7 +13613,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
 			(at 149.86 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12866,6 +13625,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 149.86 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
 			(at 149.86 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12886,88 +13656,6 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 220.98 44.45 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2ce84ab7-7812-48a2-8690-dceb3110a03a")
-		(property "Reference" "R10"
-			(at 217.17 45.72 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330 ohms"
-			(at 217.17 43.18 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 220.98 46.228 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 220.98 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4a762f65-7244-4b36-8a2a-b9e07ef3198f")
-		)
-		(pin "1"
-			(uuid "a4572aec-8e61-4e96-b921-23dc968101de")
-		)
-		(instances
-			(project "esp32_chargerbot"
-				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -13015,7 +13703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/0402WGF4701TCE/C25900"
 			(at 133.35 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13028,6 +13716,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 133.35 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 133.35 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13097,7 +13796,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13109,6 +13808,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 166.37 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13146,7 +13856,7 @@
 		(dnp no)
 		(uuid "30df4b00-9337-4e19-9276-ff319fb418ef")
 		(property "Reference" "R11"
-			(at 217.17 50.8 90)
+			(at 216.662 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13156,8 +13866,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330 ohms"
-			(at 217.17 48.26 90)
+		(property "Value" "330"
+			(at 216.662 50.8 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13178,7 +13888,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
 			(at 220.98 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -13191,6 +13901,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 220.98 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 220.98 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13257,7 +13978,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/ESwitch-TL3342F160QG/C2886898"
 			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13279,6 +14000,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2886898"
+			(at 137.16 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75114cfe-3c9a-455e-b085-33a33bb24193")
 		)
@@ -13289,6 +14021,85 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 105.41 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37ffcdc0-6ef9-4be8-b51c-c8714eca43e7")
+		(property "Reference" "#PWR014"
+			(at 57.15 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.61 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ace2045c-a39b-4853-a2fb-af78d9b7e5b1")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13339,7 +14150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850"
 			(at 128.27 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13361,6 +14172,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 128.27 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f3596e21-c0c2-4977-88da-6b7b5963c9fc")
 		)
@@ -13371,6 +14193,85 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 208.28 147.32 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3cde5785-d8db-4926-831c-3faa65d6bf98")
+		(property "Reference" "#PWR030"
+			(at 212.09 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 204.47 147.3199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcd60660-1870-45d5-a9f1-73cced66e1f4")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -13420,7 +14321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 232.41 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -13433,6 +14334,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 232.41 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 232.41 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13532,6 +14444,189 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 68.58 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ffb2d21-6375-4236-bd8c-15df85b1a1fc")
+		(property "Reference" "D2"
+			(at 68.58 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMAJ5.0A"
+			(at 68.58 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C83329"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83329"
+			(at 68.58 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6d87f9d5-d61e-4c1f-b35d-1593869c846f")
+		)
+		(pin "1"
+			(uuid "516b8d68-2d55-4e62-ad0b-0002545524ac")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 54.61 40.64 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "44d3bd3f-e3c2-4dcb-8b50-5058f53c56fb")
+		(property "Reference" "F1"
+			(at 54.61 34.29 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Polyfuse"
+			(at 54.61 36.83 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+			(at 59.69 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C1512049"
+			(at 54.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 54.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1512049"
+			(at 54.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "261467f9-c38f-41a9-a7dc-c6cd1bfa2011")
+		)
+		(pin "1"
+			(uuid "65774bb0-5a5a-4052-a84c-2299f15257ca")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "F1")
 					(unit 1)
 				)
 			)
@@ -13781,8 +14876,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5337088"
-			(at 71.12 62.23 0)
+		(property "LCSC" "C5337088"
+			(at 45.72 62.23 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13861,7 +14956,7 @@
 				)
 			)
 		)
-		(property "Value" "C_Polarized_1000uF"
+		(property "Value" "1000uF"
 			(at 234.696 52.832 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13882,7 +14977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/83172-RVT1C102M1010VG/C82017"
 			(at 234.95 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13904,6 +14999,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C82017"
+			(at 234.95 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db022ca1-fd1f-47ae-8a02-e629588ee7b1")
 		)
@@ -13914,6 +15020,96 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 184.15 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b92270d-40dc-4d5b-b448-de727fe25dde")
+		(property "Reference" "C11"
+			(at 184.15 44.704 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 184.15 47.244 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 187.96 49.8348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850"
+			(at 184.15 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 184.15 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 184.15 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0cc5285-53df-443f-b96c-955c1670612f")
+		)
+		(pin "2"
+			(uuid "e36582f5-2a80-40bf-8f6e-b19bd86ef612")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -14038,7 +15234,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/0402WGF4701TCE/C25900"
 			(at 106.68 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -14060,6 +15256,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25900"
+			(at 106.68 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5ad86bc0-426a-4d11-9d1c-8f8ab89ed7c9")
 		)
@@ -14070,6 +15277,84 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 39.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4dc3f6a8-93df-4fa7-8c54-f8bffdfba52f")
+		(property "Reference" "#PWR035"
+			(at 74.93 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "720372d2-4f5f-44b1-96c0-22b473f37d2d")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -14120,7 +15405,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/15869-CL05B103KB5NNNC/C15195"
 			(at 157.48 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -14132,6 +15417,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 157.48 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15195"
 			(at 157.48 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -14337,7 +15633,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330 ohms"
+		(property "Value" "330"
 			(at 208.28 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14359,7 +15655,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
 			(at 212.09 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -14372,6 +15668,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 212.09 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 212.09 31.75 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14440,7 +15747,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 255.27 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -14453,6 +15760,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 255.27 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 255.27 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14658,7 +15976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330 ohms"
+		(property "Value" "330"
 			(at 208.28 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14680,7 +15998,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
 			(at 212.09 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -14693,6 +16011,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 212.09 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 212.09 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14727,10 +16056,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "629f8ae9-e05d-4519-bc19-2118d8ebe13d")
 		(property "Reference" "R7"
-			(at 62.23 156.21 90)
+			(at 62.23 157.734 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14739,8 +16067,8 @@
 				)
 			)
 		)
-		(property "Value" "100 ohms"
-			(at 62.23 158.75 90)
+		(property "Value" "100"
+			(at 62.23 160.274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14760,7 +16088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25819-0402WGF1000TCE/C25076"
 			(at 62.23 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -14773,6 +16101,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 62.23 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 62.23 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14864,6 +16203,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5656610"
+			(at 104.14 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "43b05c18-c09e-426d-8e1c-ccb5cb3a2d36")
 		)
@@ -14912,7 +16262,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148"
+		(property "Value" "B5819W"
 			(at 48.26 176.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14922,7 +16272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -14933,7 +16283,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C8598"
 			(at 48.26 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -14977,6 +16327,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C8598"
+			(at 48.26 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9f41eb44-267b-47fa-bcc0-566d68bdd4e7")
 		)
@@ -14987,6 +16348,98 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 207.01 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c00b5ba-6f74-430d-870a-69396a0074c1")
+		(property "Reference" "C17"
+			(at 209.55 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 209.55 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 207.9752 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923"
+			(at 207.01 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 207.01 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 207.01 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d65f6ec-3bb9-467d-8934-37f52dd354d4")
+		)
+		(pin "1"
+			(uuid "414f3761-5165-4693-b6cd-14728ffb9d99")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -15036,7 +16489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 128.27 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -15049,6 +16502,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 128.27 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 128.27 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15116,7 +16580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
 			(at 142.24 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -15129,6 +16593,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 142.24 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 142.24 63.5 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15226,6 +16701,98 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 210.82 151.13 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72a367e0-94a7-429e-9f7d-2f27a621f79a")
+		(property "Reference" "R15"
+			(at 209.042 152.146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 208.788 150.114 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 212.598 151.13 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
+			(at 210.82 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 210.82 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 210.82 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "376760ec-9099-4a4d-91b9-ed69ac195991")
+		)
+		(pin "1"
+			(uuid "61b66a03-b744-49ae-b822-1372e8a0c963")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -15388,119 +16955,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Distance:VL53L0CXV0DH1")
-		(at 41.91 110.49 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74f70cd9-7eb9-486e-892d-674a1525372c")
-		(property "Reference" "U6"
-			(at 65.532 116.078 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "VL53L0CXV0DH1"
-			(at 65.532 118.618 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "OptoDevice:ST_VL53L0X"
-			(at 24.765 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/vl53l0x.pdf"
-			(at 39.37 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "2m distance ranging ToF sensor, Optical LGA12"
-			(at 41.91 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "11"
-			(uuid "58d1a908-fc92-4335-b3c7-a8971538e133")
-		)
-		(pin "4"
-			(uuid "709e66c4-2d63-4a76-a51e-cf2daa5fa591")
-		)
-		(pin "9"
-			(uuid "3f79b2e1-72c5-41b2-9674-dee6bb4893d8")
-		)
-		(pin "8"
-			(uuid "ddb2d462-116b-4e1f-9853-6b500be44626")
-		)
-		(pin "1"
-			(uuid "13678354-ea49-493d-9bab-e286e6e35db9")
-		)
-		(pin "2"
-			(uuid "9d48f9de-0451-4761-8244-335fc6ce8f93")
-		)
-		(pin "3"
-			(uuid "4756c16b-4c54-410e-b3bd-37c3252df281")
-		)
-		(pin "5"
-			(uuid "f8f607e3-b581-4881-b887-1fe773178155")
-		)
-		(pin "6"
-			(uuid "71fc943e-ea7c-4edf-b822-3c650ab94ee0")
-		)
-		(pin "7"
-			(uuid "fea15c51-53fd-4b92-abc1-1290b9b8552c")
-		)
-		(pin "10"
-			(uuid "839a5e3d-0734-4840-9d87-e627079f6ddc")
-		)
-		(pin "12"
-			(uuid "9502a1d2-c982-45a6-a4ae-eda3f33cee50")
-		)
-		(instances
-			(project "esp32_chargerbot"
-				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 53.34 44.45 180)
+		(at 29.21 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15511,7 +16967,7 @@
 		(fields_autoplaced yes)
 		(uuid "7509f02c-0820-411d-a6e3-a8807363aef4")
 		(property "Reference" "#PWR028"
-			(at 53.34 38.1 0)
+			(at 22.86 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15522,7 +16978,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 53.34 39.37 0)
+			(at 27.94 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15532,7 +16988,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 44.45 0)
+			(at 29.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15543,7 +16999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 44.45 0)
+			(at 29.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15554,7 +17010,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 53.34 44.45 0)
+			(at 29.21 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15598,7 +17054,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "330 ohms"
+		(property "Value" "330"
 			(at 204.724 19.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15620,7 +17076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
 			(at 209.55 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -15633,6 +17089,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 209.55 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 209.55 21.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15701,7 +17168,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 237.49 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15714,6 +17181,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 237.49 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 237.49 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15798,6 +17276,17 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-S3 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 3.3V, onboard antenna, SMD"
+			(at 177.8 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2913200"
 			(at 177.8 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -15935,6 +17424,98 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 186.69 54.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82869ebb-8e93-419f-a2d9-0272265c1df5")
+		(property "Reference" "C10"
+			(at 189.738 50.546 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1uF"
+			(at 189.738 53.086 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 190.5 53.6448 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923"
+			(at 186.69 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 186.69 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 186.69 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e63aad5-fcf3-48b6-b6ee-71f20ed74830")
+		)
+		(pin "2"
+			(uuid "04842aba-211f-45ce-9aaf-7956e191ca56")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -16092,84 +17673,6 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 25.4 97.79 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84d2102d-e10d-4b39-a8c8-12cd26a312c4")
-		(property "Reference" "#PWR014"
-			(at 25.4 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 25.4 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 25.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 25.4 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a6d311f6-e47a-4955-9e53-75e73d7c348a")
-		)
-		(instances
-			(project "esp32_chargerbot"
-				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -16530,7 +18033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C6186"
 			(at 116.84 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -16542,6 +18045,17 @@
 			)
 		)
 		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(at 114.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6186"
 			(at 114.3 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -16643,6 +18157,84 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 48.26 109.22 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0233a65-5bf7-4877-b8fd-a1ecc8094319")
+		(property "Reference" "#PWR013"
+			(at 48.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 48.26 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 48.26 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 48.26 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64644ef5-0b57-4281-b206-db5d31e37eb7")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -16770,7 +18362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 115.57 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -16783,6 +18375,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 115.57 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 115.57 184.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16886,88 +18489,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 27.94 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a6454b8c-42ee-4fc7-b63d-829a42d414d0")
-		(property "Reference" "C11"
-			(at 31.75 125.7299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 31.75 128.2699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 28.9052 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 27.94 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "24d47bbf-dc11-453f-ace3-97927c3b6726")
-		)
-		(pin "2"
-			(uuid "caab51a6-f1a4-46d6-bbda-08b0d593b0a7")
-		)
-		(instances
-			(project "esp32_chargerbot"
-				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 229.87 113.03 180)
 		(unit 1)
@@ -17011,7 +18532,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 229.87 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -17024,6 +18545,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 229.87 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 229.87 113.03 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17173,7 +18705,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 245.11 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -17186,6 +18718,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 245.11 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 245.11 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17304,7 +18847,7 @@
 		(dnp no)
 		(uuid "b3f379e9-af5c-4cff-8d6b-b2fcc9e40664")
 		(property "Reference" "R9"
-			(at 213.614 34.29 90)
+			(at 211.836 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17314,8 +18857,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "330 ohms"
-			(at 213.614 36.83 90)
+		(property "Value" "330"
+			(at 211.836 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17336,7 +18879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/25847-0402WGF3300TCE/C25104"
 			(at 218.44 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17349,6 +18892,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 218.44 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 218.44 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17418,7 +18972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C23733"
 			(at 87.63 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17430,6 +18984,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 87.63 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23733"
 			(at 87.63 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17499,7 +19064,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 251.46 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -17512,6 +19077,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 251.46 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 251.46 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17583,7 +19159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 264.16 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -17596,6 +19172,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 264.16 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 264.16 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17635,7 +19222,7 @@
 		(dnp no)
 		(uuid "bfe310d7-da9d-4294-8959-1b4163c782e2")
 		(property "Reference" "R8"
-			(at 23.114 154.94 90)
+			(at 26.162 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17645,8 +19232,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k ohms"
-			(at 23.114 157.48 90)
+		(property "Value" "10k"
+			(at 26.162 157.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17667,7 +19254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744"
 			(at 27.94 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -17680,6 +19267,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 27.94 160.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17826,7 +19424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17838,6 +19436,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 81.28 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 81.28 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -17907,7 +19516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 214.63 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -17919,6 +19528,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 214.63 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 214.63 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -18032,8 +19652,8 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C78960"
-			(at 194.31 86.36 0)
+		(property "LCSC" "C78960"
+			(at 215.9 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18147,6 +19767,83 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 207.01 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8b26186-39b1-4a1a-9cfc-4bdb77476d6d")
+		(property "Reference" "#PWR033"
+			(at 207.01 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.01 114.554 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 207.01 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6eafd9da-9bc0-418a-b98a-09f28c376248")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -18275,7 +19972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 267.97 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -18288,6 +19985,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 267.97 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 267.97 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18359,7 +20067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 163.83 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18371,6 +20079,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 163.83 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 163.83 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18417,7 +20136,7 @@
 				)
 			)
 		)
-		(property "Value" "2N7002"
+		(property "Value" "AO3400A"
 			(at 35.56 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18440,7 +20159,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/AO3400A/C5224194"
 			(at 31.75 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -18452,8 +20171,19 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+		(property "Description" "N-Channel MOSFET, SOT-23, Qi switch"
 			(at 35.56 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5224194"
+			(at 35.56 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18525,7 +20255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C49257"
 			(at 260.35 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -18538,6 +20268,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 260.35 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 260.35 91.44 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18607,7 +20348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/ESwitch-TL3342F160QG/C2886898"
 			(at 137.16 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -18629,6 +20370,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2886898"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdaa2bab-fa8c-4cbd-8bd4-f447ccf99a35")
 		)
@@ -18639,6 +20391,106 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 41.91 102.87 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4ff7aa5-5ef4-4929-90fe-1a53d8d5f86d")
+		(property "Reference" "J14"
+			(at 41.91 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x05"
+			(at 41.91 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
+			(at 41.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/HMTCONN-HMT_2_54_15PM/C54620386"
+			(at 41.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 41.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C54620386"
+			(at 41.91 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "85abb974-28b7-4315-8be9-8d8ee94f8549")
+		)
+		(pin "2"
+			(uuid "eeefc5b1-be0a-45d4-8bef-2f2b3b338652")
+		)
+		(pin "1"
+			(uuid "d6b9f0ee-3a98-4bec-81f8-10218fc3b8e7")
+		)
+		(pin "4"
+			(uuid "1ea7f922-6e4d-4b72-badf-ca59f544560e")
+		)
+		(pin "3"
+			(uuid "baf4c68e-2a8c-4ce7-9e72-d30c117f90ad")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "J14")
 					(unit 1)
 				)
 			)
@@ -18678,7 +20530,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
 			(at 46.99 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -18689,7 +20541,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/HMTCONN-HMT_2_54_12PM/C54620389"
 			(at 46.99 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -18711,6 +20563,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C54620389"
+			(at 46.99 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1226aedc-7e1f-40f0-8791-b8f37b74d5a7")
 		)
@@ -18721,6 +20584,85 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 123.19 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e910a042-e529-4f85-b3b3-d72bb9ed5bf1")
+		(property "Reference" "#PWR034"
+			(at 113.03 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 115.57 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 119.38 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da2178be-bcf2-4f80-a285-9928b24d8cd2")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -18769,7 +20711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/vl53l0x.pdf"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C91199"
 			(at 57.15 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -18782,6 +20724,17 @@
 		)
 		(property "Description" "2m distance ranging ToF sensor, Optical LGA12"
 			(at 57.15 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91199"
+			(at 57.15 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18831,6 +20784,177 @@
 			(project "esp32_chargerbot"
 				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 229.87 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed561b8d-48c0-48ad-b7cd-3ca1e9a72f3d")
+		(property "Reference" "#PWR031"
+			(at 229.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 229.87 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 229.87 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72599be1-12a2-4690-888c-0ce9414b98df")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 214.63 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f19e831f-1c90-4e0b-8973-0171b66c1ac9")
+		(property "Reference" "R16"
+			(at 217.17 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 217.17 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 212.852 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/12256-0402WGF1001TCE/C11702"
+			(at 214.63 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 214.63 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 214.63 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e67f7c2a-6407-4c1d-a86b-d41b2e79de12")
+		)
+		(pin "2"
+			(uuid "7457eddb-bfa1-437f-8a29-0b6b6b0a9cc4")
+		)
+		(instances
+			(project "esp32_chargerbot"
+				(path "/c88178a8-d358-4543-a867-204332c5a9cb"
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -19037,7 +21161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/16532-CL21A106KAYNNNE/C15850"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19049,6 +21173,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 99.06 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 99.06 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -19096,7 +21231,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100nF"
 			(at 109.474 160.782 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19118,7 +21253,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525"
 			(at 116.84 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -19131,6 +21266,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 116.84 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 116.84 162.56 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19212,6 +21358,17 @@
 			)
 		)
 		(property "Description" "TDK InvenSense MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
+			(at 139.7 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5656610"
 			(at 139.7 181.61 0)
 			(hide yes)
 			(show_name no)
